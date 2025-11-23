@@ -1,6 +1,6 @@
 import random
 import time
-# Bro Life Simulator - A virtual bro experience
+
 user = {}
 stats = {
     "energy": 80,
